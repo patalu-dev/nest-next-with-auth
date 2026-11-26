@@ -1,0 +1,17 @@
+packages:
+  - "apps/*"
+
+overrides:
+  "@prisma/config>deepmerge-ts": 8.0.2
+  "@prisma/config>effect": 3.22.1
+  glob: 14.0.6
+  minimatch: 11.0.9
+
+onlyBuiltDependencies:
+  - "@parcel/watcher"
+  - "@prisma/client"
+  - "@prisma/engines"
+  - bcrypt
+  - esbuild
+  - prisma
+  - sharp
